@@ -1,0 +1,13 @@
+La estabilidad y la seguridad de un servidor son los cimientos técnicos 
+que sostienen la existencia de cualquier plataforma comunitaria en el entorno real. 
+Cuando el servidor opera de manera estable, se garantiza la continuidad de las 
+herramientas de comunicación, permitiendo que debates, votaciones y construcciones 
+colectivas fluyan sin interrupciones ni pérdidas de datos por sobrecarga de tráfico. 
+Por otro lado, la seguridad operativa actúa como un escudo que resguarda la información 
+sensible y el anonimato de los participantes, evitando que vulnerabilidades de 
+configuración expongan al colectivo ante agentes externos. Si el sistema experimenta 
+caídas constantes o brechas de seguridad, se fractura inmediatamente la confianza 
+que los usuarios depositan en el proyecto, lo que desencadena el abandono de la 
+herramienta y debilita la participación activa. Por lo tanto, un servidor confiable 
+no es un simple requerimiento técnico, sino una garantía política y social indispensable 
+para proteger y mantener vivo el tejido de un espacio participativo digital.
